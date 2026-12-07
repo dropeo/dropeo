@@ -1,4 +1,4 @@
-<h1 align="center">João Pedro Oliveira</h1>
+<h1 align="center">Pedro Oliveira</h1>
 
 <p align="center">
   <b>Desenvolvedor Full-Stack · Backend Java &amp; React</b><br>
