@@ -14,7 +14,30 @@
 Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF)**, com foco em **backend Java**. Levo aplicações da ideia à produção: desenho a API, modelo a base de dados, construo a interface e faço o deploy com **Docker**. Trabalho com microsserviços e mensageria **Kafka**, autenticação **OAuth2**, pipelines de dados em **Python** e modelos de machine learning.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,kafka,postgres,py,sklearn,selenium,react,angular,ts,js,html,css,vite,docker,kubernetes,githubactions,nginx,prometheus,grafana,vercel,git&perline=12" alt="Java, Spring, Maven, Kafka, PostgreSQL, Python, scikit-learn, Selenium, React, Angular, TypeScript, JavaScript, HTML, CSS, Vite, Docker, Kubernetes, GitHub Actions, nginx, Prometheus, Grafana, Vercel, Git">
+  <a href="https://dev.java" title="Java"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java"></a>
+  <a href="https://spring.io/projects/spring-boot" title="Spring Boot"><img src="https://skillicons.dev/icons?i=spring" width="44" height="44" alt="Spring Boot"></a>
+  <a href="https://maven.apache.org" title="Maven"><img src="https://skillicons.dev/icons?i=maven" width="44" height="44" alt="Maven"></a>
+  <a href="https://kafka.apache.org" title="Apache Kafka"><img src="https://skillicons.dev/icons?i=kafka" width="44" height="44" alt="Apache Kafka"></a>
+  <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL"></a>
+  <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python"></a>
+  <a href="https://scikit-learn.org" title="scikit-learn"><img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn"></a>
+  <a href="https://www.selenium.dev" title="Selenium"><img src="https://skillicons.dev/icons?i=selenium" width="44" height="44" alt="Selenium"></a>
+  <a href="https://react.dev" title="React"><img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React"></a>
+  <a href="https://angular.dev" title="Angular"><img src="https://skillicons.dev/icons?i=angular" width="44" height="44" alt="Angular"></a>
+  <a href="https://www.typescriptlang.org" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript"></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript"></a>
+  <br>
+  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML"></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS"></a>
+  <a href="https://vite.dev" title="Vite"><img src="https://skillicons.dev/icons?i=vite" width="44" height="44" alt="Vite"></a>
+  <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker"></a>
+  <a href="https://kubernetes.io" title="Kubernetes"><img src="https://skillicons.dev/icons?i=kubernetes" width="44" height="44" alt="Kubernetes"></a>
+  <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions" width="44" height="44" alt="GitHub Actions"></a>
+  <a href="https://nginx.org" title="nginx"><img src="https://skillicons.dev/icons?i=nginx" width="44" height="44" alt="nginx"></a>
+  <a href="https://prometheus.io" title="Prometheus"><img src="https://skillicons.dev/icons?i=prometheus" width="44" height="44" alt="Prometheus"></a>
+  <a href="https://grafana.com" title="Grafana"><img src="https://skillicons.dev/icons?i=grafana" width="44" height="44" alt="Grafana"></a>
+  <a href="https://vercel.com" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel" width="44" height="44" alt="Vercel"></a>
+  <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git"></a>
 </p>
 
 <p align="center">
