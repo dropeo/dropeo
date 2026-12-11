@@ -14,7 +14,7 @@
 Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF)**, com foco em **backend Java**. Levo aplicações da ideia à produção: desenho a API, modelo a base de dados, construo a interface e faço o deploy com **Docker**. Trabalho com microsserviços e mensageria **Kafka**, autenticação **OAuth2**, pipelines de dados em **Python** e modelos de machine learning.
 
 <p align="center">
-  <sub><b>Linguagens</b></sub><br>
+  <sub><b>Lang</b></sub><br>
   <a href="https://dev.java" title="Java"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java"></a>
   <a href="https://kotlinlang.org" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin" width="44" height="44" alt="Kotlin"></a>
   <a href="https://www.python.org" title="Python"><img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python"></a>
@@ -71,7 +71,7 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
 </p>
 
 <p align="center">
-  <sub><b>Ferramentas</b></sub><br>
+  <sub><b>Tools</b></sub><br>
   <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git"></a>
   <a href="https://github.com" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub"></a>
   <a href="https://bitbucket.org" title="Bitbucket"><img src="https://skillicons.dev/icons?i=bitbucket" width="44" height="44" alt="Bitbucket"></a>
