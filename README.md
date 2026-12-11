@@ -37,6 +37,7 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
   <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs" width="44" height="44" alt="C#"></a>
   <a href="https://dotnet.microsoft.com" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet" width="44" height="44" alt=".NET"></a>
   <a href="https://www.sqlite.org" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite" width="44" height="44" alt="SQLite"></a>
+  <a href="https://www.mysql.com" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL"></a>
   <a href="https://www.jenkins.io" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins" width="44" height="44" alt="Jenkins"></a>
   <a href="https://kafka.apache.org" title="Apache Kafka"><img src="https://skillicons.dev/icons?i=kafka" width="44" height="44" alt="Apache Kafka"></a>
   <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL"></a>
