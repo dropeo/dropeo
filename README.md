@@ -74,6 +74,7 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
   <sub><b>Ferramentas</b></sub><br>
   <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git"></a>
   <a href="https://github.com" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub"></a>
+  <a href="https://bitbucket.org" title="Bitbucket"><img src="https://skillicons.dev/icons?i=bitbucket" width="44" height="44" alt="Bitbucket"></a>
   <a href="https://www.selenium.dev" title="Selenium"><img src="https://skillicons.dev/icons?i=selenium" width="44" height="44" alt="Selenium"></a>
   <a href="https://www.vim.org" title="Vim"><img src="https://skillicons.dev/icons?i=vim" width="44" height="44" alt="Vim"></a>
   <a href="https://www.jetbrains.com/idea/" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea" width="44" height="44" alt="IntelliJ IDEA"></a>
