@@ -38,8 +38,6 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
   <a href="https://angular.dev" title="Angular"><img src="https://skillicons.dev/icons?i=angular" width="44" height="44" alt="Angular"></a>
   <a href="https://vite.dev" title="Vite"><img src="https://skillicons.dev/icons?i=vite" width="44" height="44" alt="Vite"></a>
   <a href="https://getbootstrap.com" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap" width="44" height="44" alt="Bootstrap"></a>
-  <a href="https://jquery.com" title="jQuery"><img src="https://skillicons.dev/icons?i=jquery" width="44" height="44" alt="jQuery"></a>
-  <a href="https://gulpjs.com" title="Gulp"><img src="https://skillicons.dev/icons?i=gulp" width="44" height="44" alt="Gulp"></a>
 </p>
 
 <p align="center">
@@ -69,8 +67,6 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
   <a href="https://nginx.org" title="nginx"><img src="https://skillicons.dev/icons?i=nginx" width="44" height="44" alt="nginx"></a>
   <a href="https://prometheus.io" title="Prometheus"><img src="https://skillicons.dev/icons?i=prometheus" width="44" height="44" alt="Prometheus"></a>
   <a href="https://grafana.com" title="Grafana"><img src="https://skillicons.dev/icons?i=grafana" width="44" height="44" alt="Grafana"></a>
-  <a href="https://cloud.google.com" title="Google Cloud"><img src="https://skillicons.dev/icons?i=gcp" width="44" height="44" alt="Google Cloud"></a>
-  <a href="https://www.terraform.io" title="Terraform"><img src="https://skillicons.dev/icons?i=terraform" width="44" height="44" alt="Terraform"></a>
   <a href="https://vercel.com" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel" width="44" height="44" alt="Vercel"></a>
 </p>
 
@@ -84,7 +80,7 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
   <a href="https://code.visualstudio.com" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="44" height="44" alt="VS Code"></a>
   <a href="https://www.postman.com" title="Postman"><img src="https://skillicons.dev/icons?i=postman" width="44" height="44" alt="Postman"></a>
   <a href="https://kernel.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux"></a>
-  <a href="https://ubuntu.com" title="Ubuntu"><img src="https://skillicons.dev/icons?i=ubuntu" width="44" height="44" alt="Ubuntu"></a>
+  <a href="https://archlinux.org" title="Arch Linux"><img src="https://skillicons.dev/icons?i=arch" width="44" height="44" alt="Arch Linux"></a>
 </p>
 
 <p align="center">
