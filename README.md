@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Desenvolvedor Full-Stack · Java &amp; .NET · React &amp; Angular</b><br>
-  <sub>Full-Stack Developer · Java &amp; .NET · React &amp; Angular · Portugal</sub>
+  <sub>Full-Stack Developer · Java &amp; .NET · React &amp; Angular </sub>
 </p>
 
 <p align="center">
