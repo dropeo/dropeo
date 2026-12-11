@@ -1,8 +1,8 @@
 <h1 align="center">Pedro</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full-Stack · Backend Java &amp; React</b><br>
-  <sub>Full-Stack Developer · Java backend &amp; React · Portugal</sub>
+  <b>Desenvolvedor Full-Stack · Java &amp; .NET · React &amp; Angular</b><br>
+  <sub>Full-Stack Developer · Java &amp; .NET · React &amp; Angular · Portugal</sub>
 </p>
 
 <p align="center">
@@ -34,6 +34,10 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
   <a href="https://vite.dev" title="Vite"><img src="https://skillicons.dev/icons?i=vite" width="44" height="44" alt="Vite"></a>
   <a href="https://spring.io/projects/spring-boot" title="Spring Boot"><img src="https://skillicons.dev/icons?i=spring" width="44" height="44" alt="Spring Boot"></a>
   <a href="https://maven.apache.org" title="Maven"><img src="https://skillicons.dev/icons?i=maven" width="44" height="44" alt="Maven"></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs" width="44" height="44" alt="C#"></a>
+  <a href="https://dotnet.microsoft.com" title=".NET"><img src="https://skillicons.dev/icons?i=dotnet" width="44" height="44" alt=".NET"></a>
+  <a href="https://www.sqlite.org" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite" width="44" height="44" alt="SQLite"></a>
+  <a href="https://www.jenkins.io" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins" width="44" height="44" alt="Jenkins"></a>
   <a href="https://kafka.apache.org" title="Apache Kafka"><img src="https://skillicons.dev/icons?i=kafka" width="44" height="44" alt="Apache Kafka"></a>
   <a href="https://www.postgresql.org" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL"></a>
   <a href="https://scikit-learn.org" title="scikit-learn"><img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn"></a>
