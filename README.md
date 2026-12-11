@@ -78,7 +78,6 @@ Desenvolvedor full-stack formado pelo **Instituto de Computação da UFF (IC-UFF
   <a href="https://www.vim.org" title="Vim"><img src="https://skillicons.dev/icons?i=vim" width="44" height="44" alt="Vim"></a>
   <a href="https://www.jetbrains.com/idea/" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea" width="44" height="44" alt="IntelliJ IDEA"></a>
   <a href="https://code.visualstudio.com" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="44" height="44" alt="VS Code"></a>
-  <a href="https://www.postman.com" title="Postman"><img src="https://skillicons.dev/icons?i=postman" width="44" height="44" alt="Postman"></a>
   <a href="https://kernel.org" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="44" height="44" alt="Linux"></a>
   <a href="https://archlinux.org" title="Arch Linux"><img src="https://skillicons.dev/icons?i=arch" width="44" height="44" alt="Arch Linux"></a>
 </p>
