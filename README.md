@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://dropedev.vercel.app"><b>Portfolio</b></a> ·
-  <a href="https://www.linkedin.com/in/dropedev/"><b>LinkedIn</b></a> ·
-  <a href="mailto:ptjpoliveira@gmail.com"><b>ptjpoliveira@gmail.com</b></a>
+  <a href="https://dropedev.vercel.app" title="Portfolio"><img src="assets/portfolio.svg" width="36" height="36" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/dropedev/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="36" height="36" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:ptjpoliveira@gmail.com" title="ptjpoliveira@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="36" height="36" alt="Email"></a>
 </p>
 
 ---
