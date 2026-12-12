@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack Developer · Java/Spring &amp; Angular/React</b><br>
-  📍 Porto, Portugal · Open to remote, hybrid or on-site · Authorised to work in Portugal
+  📍 Porto, Portugal · Remote, hybrid or on-site · Available now
 </p>
 
 <p align="center">
