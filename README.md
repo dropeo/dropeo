@@ -18,8 +18,9 @@ Hi, I'm João Pedro 👋 I build complete systems, from the API and the database
 ### Featured projects
 
 - **[Atlas](https://github.com/dropeo/Atlas)** · [live demo](https://atlas-system-six.vercel.app) — Digital bank where every transfer passes a risk check before it runs: double-entry ledger, audit trail, Kafka notifications and Keycloak sign-in. 47 tests plus Playwright E2E.<br><sub>Java · Spring Boot · Kafka · Keycloak · PostgreSQL · React · Docker</sub>
+- **Trace** · [live demo](https://trace-system.vercel.app) — Who did what, and when, on any public GitHub user or repository: commits per year, activity calendar, stacks and a technical profile built from the data. Runs entirely in the browser. 37 tests. Code available on request.<br><sub>Angular 22 · TypeScript · RxJS · Vitest · Docker</sub>
 - **[Nexo](https://github.com/dropeo/Nexo)** · [live demo](https://nexo-system.vercel.app) — Team and task management where each person sees only what their role allows: JWT, RBAC, lockout after failed sign-ins, CI on every push. 25 tests.<br><sub>Java 17 · Spring Boot · Spring Security · PostgreSQL · React · GitHub Actions</sub>
-- **[Shield](https://github.com/dropeo/Shield)** · [live demo](https://shield-system.vercel.app) — Turns nginx and Apache logs into alerts ranked by severity, flagging SQL injection, XSS, path traversal and brute force. 48 tests.<br><sub>Java · Spring Boot · React · TypeScript · Docker</sub>
+- **[Shield](https://github.com/dropeo/Shield)** · [live demo](https://shield-system.vercel.app) — Turns nginx and Apache logs into alerts ranked by severity, flagging SQL injection, XSS, path traversal and brute force. 48 tests.<br><sub>Java · Spring Boot · React · TypeScript · PostgreSQL · Docker</sub>
 - **[Quantum](https://github.com/dropeo/Quantum)** · [live demo](https://quantum-system-alpha.vercel.app) — Turns 344k retail orders into a Power BI-ready warehouse with forecasting and anomaly alerts. 72 tests, 85% coverage.<br><sub>Python · SQL · DuckDB · scikit-learn · Streamlit</sub>
 
 ### Stack
@@ -36,6 +37,8 @@ Hi, I'm João Pedro 👋 I build complete systems, from the API and the database
   <a href="https://www.docker.com" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker"></a>
   <a href="https://kubernetes.io" title="Kubernetes"><img src="https://skillicons.dev/icons?i=kubernetes" width="44" height="44" alt="Kubernetes"></a>
   <a href="https://github.com/features/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions" width="44" height="44" alt="GitHub Actions"></a>
+  <a href="https://vitest.dev" title="Vitest"><img src="https://skillicons.dev/icons?i=vitest" width="44" height="44" alt="Vitest"></a>
+  <a href="https://vercel.com" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel" width="44" height="44" alt="Vercel"></a>
   <a href="https://git-scm.com" title="Git"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git"></a>
 </p>
 
