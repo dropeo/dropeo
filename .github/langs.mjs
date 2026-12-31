@@ -8,7 +8,7 @@ const TOP = 6;
 const IGNORE = new Set(["Jupyter Notebook"]);
 const COLORS = {
   Java: "#b07219", TypeScript: "#3178c6", Python: "#3572A5", JavaScript: "#f1e05a", CSS: "#663399",
-  HTML: "#e34c26", C: "#555555", PLpgSQL: "#336790", Shell: "#89e051", Dockerfile: "#384d54", Kotlin: "#A97BFF", Go: "#00ADD8",
+  HTML: "#e34c26", C: "#555555", PLpgSQL: "#336790", Shell: "#89e051", Dockerfile: "#384d54", PLSQL: "#c74634", "C#": "#178600", PowerShell: "#012456", Kotlin: "#A97BFF", Go: "#00ADD8",
 };
 
 const headers = { Accept: "application/vnd.github+json", "User-Agent": "profile-langs" };
@@ -48,8 +48,8 @@ const legend = top.map((l, i) => {
 }).join("");
 const H = 34 + Math.ceil(top.length / 2) * 26;
 
-writeFileSync("langs.svg", `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Linguagens mais usadas">
-<style>text{font:600 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.n{fill:#8b949e}.p{fill:#c9a66a;font-weight:500}</style>
+writeFileSync("langs.svg", `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Most used languages">
+<style>text{font:600 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.n{fill:#57606a}.p{fill:#8a6a2f;font-weight:500}@media(prefers-color-scheme:dark){.n{fill:#adbac7}.p{fill:#c9a66a}}</style>
 <clipPath id="r"><rect width="${BAR}" height="10" rx="5"/></clipPath>
 <g transform="translate(${(W - BAR) / 2} 0)" clip-path="url(#r)">${bar}</g>
 <g transform="translate(${(W - 320) / 2} 0)">${legend}</g>
